@@ -1,0 +1,80 @@
+/* Mobile original*/
+body{
+    background-color: lightcyan;
+    transition: 1s;
+}
+.container{
+    display: grid;
+    grid-template-areas: "header"
+                         "navbar"
+                         "content"
+                         "ads"
+                         "footer";
+    grid-template-rows:auto auto 1fr auto auto ;
+    min-height: 100vh;
+}
+
+/* Tablet */
+@media screen and (min-width: 768px) and (max-width: 1023px) {
+    body {
+        background-color: lightblue;
+        transition: 1s;
+    }
+    .container {
+        grid-template-areas: "header header"
+                             "navbar content"
+                             "ads ads"
+                             "footer footer";
+        grid-template-rows:auto auto auto auto;
+        grid-template-columns:1fr 1fr;
+    }
+}
+
+/* Desktop */
+@media screen and (min-width: 1024px) {
+    body {
+        background-color: lightsteelblue;
+        transition: 1s;
+    }
+    .container {
+        display: grid;
+        grid-template-areas: "header header header"
+                             "navbar content ads"
+                             "footer footer footer";
+        grid-template-columns: 1fr 2fr 1fr;
+        grid-template-rows: auto 1fr auto;
+        text-align: center;
+    }
+}
+
+header {
+    grid-area: header;
+    background-color: lightgray;
+    border: 2px solid black;
+    border-radius: 10px;
+}
+nav {
+    grid-area: navbar;
+    background-color: lightgray;
+    border: 2px solid black;
+    border-radius: 10px;
+}
+.content {
+    grid-area: content;
+    background-color: lightgray;
+    border: 2px solid black;
+    border-radius: 10px;
+}
+.ads {
+    grid-area: ads;
+    background-color: lightgray;
+    border: 2px solid black;
+    border-radius: 10px;
+
+}
+footer {
+    grid-area: footer;
+    background-color: lightgray;
+    border: 2px solid black;
+    border-radius: 10px;
+}
